@@ -1,0 +1,23 @@
+{
+  "name": "DEOLA Plomberie Chauffage",
+  "short_name": "DEOLA",
+  "description": "Plombier chauffagiste artisan à Assieu (38150), spécialiste plomberie, chauffage et rénovation de salle de bain.",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0c1f3d",
+  "lang": "fr-FR",
+  "icons": [
+    {
+      "src": "images/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
